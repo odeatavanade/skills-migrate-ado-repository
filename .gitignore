@@ -56,3 +56,4 @@ crash.*.log
 # Ignore Terraform lock file
 .terraform.lock.hcl
 
+ado/config.yml
